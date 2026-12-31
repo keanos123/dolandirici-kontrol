@@ -32,7 +32,7 @@ function oge(ad, yazi) {
   return o;
 }
 
-/** Mesajı, belirtilerin geçtiği yerleri numaralı işaretleyerek yazar. Metin hep düz yazı olarak eklenir. */
+// Mesajı, belirtilerin geçtiği yerleri numaralı işaretleyerek yazar. Metin hep düz yazı olarak eklenir.
 function balonuYaz(metin, belirtiler) {
   const sinirlar = new Set([0, metin.length]);
   const yerler = belirtiler.flatMap((b, i) => b.yerler.map((y) => ({ ...y, no: i + 1 })));

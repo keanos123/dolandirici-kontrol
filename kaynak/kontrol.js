@@ -1,6 +1,3 @@
-// Kontrol motoru. Ağa çıkmaz, hiçbir şey saklamaz: metin ve kurallar girer, sonuç çıkar.
-// Hem tarayıcıda hem testlerde aynı dosya çalışır.
-
 export const EN_FAZLA_HARF = 5000;
 
 const HARF = {
@@ -10,7 +7,7 @@ const HARF = {
 };
 const GORUNMEZ = /[\u00AD\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF]/u;
 
-/** Tek harfi Türkçe ekleri ve aksanı düşmüş küçük harfe çevirir. */
+// Tek harfi Türkçe ekleri ve aksanı düşmüş küçük harfe çevirir.
 function harfiSadelestir(h) {
   const kucuk = HARF[h] ?? HARF[h.toLowerCase()] ?? h.toLowerCase();
   return kucuk.normalize("NFKD").replace(/\p{M}/gu, "");
@@ -19,13 +16,13 @@ export function sadelestir(metin) {
   return [...metin].filter((h) => !GORUNMEZ.test(h)).map(harfiSadelestir).join("");
 }
 
-/** "ş1fre" gibi, harflerin arasına sıkıştırılmış rakamları harfe çevirir. */
+// "ş1fre" gibi, harflerin arasına sıkıştırılmış rakamları harfe çevirir.
 function rakamHilesiniCoz(k) {
   if (!/[a-z][0135]+[a-z]/.test(k)) return k;
   return k.replace(/(?<=[a-z])[0135]+(?=[a-z])/g, (r) => [...r].map((x) => ({ 0: "o", 1: "i", 3: "e", 5: "s" })[x]).join(""));
 }
 
-/** Metni kelimelere böler. Her kelime, asıl metindeki yerini ve kaçıncı cümlede olduğunu taşır. */
+// Metni kelimelere böler. Her kelime, asıl metindeki yerini ve kaçıncı cümlede olduğunu taşır.
 export function kelimelereBol(metin) {
   const kelimeler = [];
   let yazi = "", bas = 0, cumle = 0, i = 0, noktaVar = false;
@@ -56,7 +53,7 @@ export function kelimelereBol(metin) {
 }
 
 const ifadeOnbellek = new Map();
-/** "hesab bloke" -> hesabınız bloke edildi. Her kelime baştan eşleşir; sonuna ! konursa birebir aranır. */
+// "hesab bloke" -> hesabınız bloke edildi. Her kelime baştan eşleşir; sonuna ! konursa birebir aranır.
 function ifadeyiCoz(ifade) {
   let p = ifadeOnbellek.get(ifade);
   if (!p) {
@@ -68,7 +65,7 @@ function ifadeyiCoz(ifade) {
 const uyar = (kelime, { k, birebir }) => [kelime.yazi, kelime.cozulmus].some((y) => (birebir ? y === k : y.startsWith(k)));
 
 const PARA_BIRIMI = /^(tl|lira|euro|avro|dolar)/;
-/** {tutar} özel ifadesi: 50 TL, 7,50 lira, 3 bin lira gibi bir para miktarı. */
+// {tutar} özel ifadesi: 50 TL, 7,50 lira, 3 bin lira gibi bir para miktarı.
 function tutarBul(kelimeler) {
   for (let i = 1; i < kelimeler.length; i++) {
     if (!PARA_BIRIMI.test(kelimeler[i].yazi)) continue;
@@ -90,7 +87,6 @@ export function ifadeBul(kelimeler, ifade) {
   return null;
 }
 
-// ---------- Bağlantılar ----------
 
 function asilAlan(host, ikinciDuzey) {
   const p = host.split(".");
@@ -99,7 +95,7 @@ function asilAlan(host, ikinciDuzey) {
 }
 const altinda = (host, alan) => host === alan || host.endsWith("." + alan);
 
-/** Metindeki bağlantıları, asıl metindeki yerleriyle bulur. */
+// Metindeki bağlantıları, asıl metindeki yerleriyle bulur.
 export function baglantilariBul(metin, ayar) {
   const sonuc = [];
   for (const e of metin.matchAll(/[^\s<>"'“”‘’(){}|,;]+/gu)) {
@@ -125,7 +121,7 @@ export function baglantilariBul(metin, ayar) {
   return sonuc;
 }
 
-/** İki yazı arasında en çok bir harf farkı (değişme, eksik, fazla ya da yer değiştirme) var mı? */
+// İki yazı arasında en çok bir harf farkı (değişme, eksik, fazla ya da yer değiştirme) var mı?
 export function birHarfFarkli(a, b) {
   if (a === b || Math.abs(a.length - b.length) > 1) return false;
   let i = 0;
@@ -192,17 +188,11 @@ export function baglantiyiIncele(b, veri) {
   return { ...b, alan, resmi, bulgular };
 }
 
-// ---------- Sonuç ----------
 
 const PUAN = { guclu: 3, zayif: 1, bilgi: 0 };
 export const SONUCLAR = ["belirti-yok", "supheli", "tehlikeli"];
 const doldur = (s, b) => s.replace(/\{(\w+)\}/g, (_, k) => b[k] ?? "");
 
-/**
- * @param {string} metin  Yapıştırılan mesaj
- * @param {object} veri   {kaliplar, kurumlar, baglanti, uyarilar}
- * @returns {{sonuc: string, bulgular: object[], baglantilar: object[], oneriler: string[]}}
- */
 export function kontrolEt(metin, veri) {
   metin = metin.slice(0, EN_FAZLA_HARF);
   const baglantilar = baglantilariBul(metin, veri.baglanti).map((b) => baglantiyiIncele(b, veri));

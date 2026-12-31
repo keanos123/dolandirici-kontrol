@@ -1,5 +1,4 @@
 {
-  "aciklama": "Bağlantı kontrollerinin listeleri. kisa.example yalnız örnek mesajlarda kullanılan kurmaca bir kısaltıcıdır.",
   "kisalticilar": ["bit.ly", "tinyurl.com", "t.ly", "cutt.ly", "is.gd", "v.gd", "rb.gy", "rebrand.ly", "shorturl.at", "ow.ly", "tiny.cc", "s.id", "goo.su", "kisa.example"],
   "ucretsiz_barindirma": ["github.io", "web.app", "firebaseapp.com", "pages.dev", "workers.dev", "netlify.app", "vercel.app", "blogspot.com", "weebly.com", "wixsite.com", "glitch.me", "000webhostapp.com", "herokuapp.com"],
   "indirilen_dosyalar": ["apk", "exe", "msi", "scr", "bat", "jar"],
