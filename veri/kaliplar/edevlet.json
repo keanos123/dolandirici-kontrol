@@ -1,0 +1,27 @@
+{
+  "ad": "Sahte e-Devlet ya da devlet yardımı",
+  "ne_yapmali": "e-Devlet'e mesajdaki bağlantıdan girme. Adresi kendin yaz: www.turkiye.gov.tr",
+  "kaynaklar": ["https://www.turkiye.gov.tr"],
+  "kurallar": [
+    {
+      "id": "edevlet-hesap-ya-da-dosya",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["e devlet", "edevlet", "kimlik bilgi", "dava dosya", "uyap", "tebligat", "mahkeme", "sgk", "savcılık", "tc kimlik", "duruşma", "celb", "celp", "emekli"],
+        ["doğrula", "askıya", "görüntüle", "güncelle", "tıkla", "giriş yap", "bulunmakta", "yeniden aç", "incele", "son gün", "tamamla", "başvur", "indirin", "öğrenmek için"]
+      ],
+      "neden": "Devlet kurumu gibi konuşuyor ama bağlantı devlet kurumlarına ayrılan gov.tr adreslerinden değil."
+    },
+    {
+      "id": "sahte-yardim",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["sosyal destek", "sosyal yardım", "devlet deste", "nakit deste", "destek ödeme", "yardım ödeme", "burs ödeme"],
+        ["hak kazan", "başvur", "son gün", "tıkla", "onaylan", "almak için"]
+      ],
+      "neden": "Devlet yardımı vaat edip seni resmî olmayan bir adrese gönderiyor."
+    }
+  ]
+}

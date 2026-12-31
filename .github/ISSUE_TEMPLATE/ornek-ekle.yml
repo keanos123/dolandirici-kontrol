@@ -1,0 +1,38 @@
+name: Örnek mesaj ekle
+description: Sana gelen bir dolandırıcılık mesajını ya da yanlış alarm veren normal bir mesajı ekle. Kod bilmen gerekmez.
+title: "Örnek: "
+labels: ["örnek"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bu form herkese açıktır.** İsim, telefon, IBAN, kimlik ve kart numarasını sil. Bağlantının sonunu `.example` yap.
+  - type: dropdown
+    id: tur
+    attributes:
+      label: Bu mesaj ne?
+      options:
+        - Dolandırıcılık, araç kaçırdı
+        - Dolandırıcılık, araç yakaladı
+        - Normal mesaj, araç yanlış alarm verdi
+    validations:
+      required: true
+  - type: textarea
+    id: metin
+    attributes:
+      label: Mesaj
+      placeholder: "Paketiniz teslim edilemedi, adresinizi güncelleyin: https://kargo-adres.example"
+    validations:
+      required: true
+  - type: input
+    id: nereden
+    attributes:
+      label: Nereden geldi?
+      placeholder: SMS, WhatsApp, e-posta
+  - type: checkboxes
+    id: onay
+    attributes:
+      label: Kontrol
+      options:
+        - label: Kişisel bilgileri sildim ve bağlantıyı değiştirdim.
+          required: true

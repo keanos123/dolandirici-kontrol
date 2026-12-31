@@ -1,0 +1,23 @@
+{
+  "aciklama": "Bağlantı kontrollerinin listeleri. kisa.example yalnız örnek mesajlarda kullanılan kurmaca bir kısaltıcıdır.",
+  "kisalticilar": ["bit.ly", "tinyurl.com", "t.ly", "cutt.ly", "is.gd", "v.gd", "rb.gy", "rebrand.ly", "shorturl.at", "ow.ly", "tiny.cc", "s.id", "goo.su", "kisa.example"],
+  "ucretsiz_barindirma": ["github.io", "web.app", "firebaseapp.com", "pages.dev", "workers.dev", "netlify.app", "vercel.app", "blogspot.com", "weebly.com", "wixsite.com", "glitch.me", "000webhostapp.com", "herokuapp.com"],
+  "indirilen_dosyalar": ["apk", "exe", "msi", "scr", "bat", "jar"],
+  "semasiz_uzantilar": ["com", "net", "org", "info", "tr", "xyz", "top", "online", "site", "shop", "club", "click", "link", "live", "icu", "vip", "store", "app", "ly", "cc", "gl", "example", "invalid"],
+  "ikinci_duzey": ["com.tr", "gov.tr", "edu.tr", "org.tr", "net.tr", "bel.tr", "pol.tr", "tsk.tr", "k12.tr", "gen.tr", "web.tr", "av.tr", "dr.tr", "biz.tr", "info.tr", "name.tr", "tel.tr", "tv.tr", "bbs.tr", "kep.tr"],
+  "nedenler": {
+    "kurum_taklidi": {"seviye": "guclu", "metin": "Bağlantıda {kurum} adı geçiyor ama adres {kurum} kurumuna ait değil. Gerçek adres: {gercek}."},
+    "benzer_yazim": {"seviye": "guclu", "metin": "Bağlantı {kurum} adresine çok benziyor ama bir iki harfi farklı. Gerçek adres: {gercek}."},
+    "resmi_adres_onde": {"seviye": "guclu", "metin": "Bağlantının başına {gercek} yazılmış ama asıl adres sonda: {alan}. Göz yanıltmak için yapılır."},
+    "kullanici_isareti": {"seviye": "guclu", "metin": "Bağlantıda @ işareti var. @ işaretinden önceki kısım süstür, asıl gidilen yer {alan}."},
+    "yabanci_harf": {"seviye": "guclu", "metin": "Bağlantıda Latin harfine benzeyen başka alfabeden harfler var. Taklit adreslerde kullanılır."},
+    "ip_adresi": {"seviye": "guclu", "metin": "Bağlantı isim yerine rakamlardan oluşan bir adrese gidiyor. Kurumlar böyle bağlantı göndermez."},
+    "dosya_indirme": {"seviye": "guclu", "metin": "Bağlantı telefona ya da bilgisayara program indiriyor (.{uzanti}). Mesajla gelen programı kurma."},
+    "punycode": {"seviye": "zayif", "metin": "Bağlantıda xn-- ile başlayan bir kısım var. Tarayıcıda farklı harflerle görünür, taklit için kullanılabilir."},
+    "kisaltilmis": {"seviye": "zayif", "metin": "Kısaltılmış bağlantı. Açmadan nereye gittiği görünmüyor."},
+    "ucretsiz_barindirma": {"seviye": "bilgi", "metin": "Sayfa, herkesin ücretsiz site açabildiği bir yerde duruyor: {alan}."},
+    "sifresiz": {"seviye": "bilgi", "metin": "Bağlantı http ile başlıyor, yani girilen bilgi şifrelenmeden gider."},
+    "resmi_adres": {"seviye": "bilgi", "metin": "{alan} adresi {kurum} için bildiğimiz adres. Bu, mesajı gerçekten onların gönderdiğini göstermez."},
+    "taninmayan": {"seviye": "bilgi", "metin": "{alan} adresini tanımıyoruz. Bu tek başına kötü olduğu anlamına gelmez."}
+  }
+}

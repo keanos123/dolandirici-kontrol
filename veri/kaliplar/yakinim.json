@@ -1,0 +1,27 @@
+{
+  "ad": "Yakının gibi yazan dolandırıcı",
+  "ne_yapmali": "Para göndermeden önce o kişiyi eski numarasından ara, sesini duy.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "yeni-numara-ve-para",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["yeni numara", "numaram değiş", "numaramı değiş", "telefonum bozul", "telefonum kır", "telefonum suya", "telefonum çalın", "telefonum tamirde", "hattım kapan", "bu numarayı kullan", "arkadaşımın telefonundan", "başkasının telefonundan", "başka numaradan", "bu numaradan yaz"],
+        ["para gönder", "para at", "para lazım", "para yolla", "para iste", "iban", "havale", "eft!", "ödemem var", "ödeme yap", "borç ver", "lira lazım", "lira gönder", "lira at", "lira yolla", "yollar mısın", "ödeyiver", "hesap no at", "hesap numarası at"]
+      ],
+      "neden": "Tanıdığın biri gibi yeni bir numaradan yazıp para istiyor."
+    },
+    {
+      "id": "yeni-numara-eskiyi-sil",
+      "seviye": "zayif",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["yeni numara", "numaram değiş", "numaramı değiş"],
+        ["eskisini sil", "eski numaramı sil", "eskiyi sil", "kimseye söyleme", "arama!", "arayamıyorum"]
+      ],
+      "neden": "Yeni numaradan yazıyor ve eski numarayı silmeni ya da aramamanı istiyor."
+    }
+  ]
+}

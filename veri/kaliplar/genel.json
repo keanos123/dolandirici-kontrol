@@ -1,0 +1,48 @@
+{
+  "ad": "Genel işaretler",
+  "yedek": true,
+  "ne_yapmali": "Acele etme. Mesajı gönderen yeri kendin bulduğun numaradan ya da siteden sor.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "para-ve-yabanci-baglanti",
+      "seviye": "zayif",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["{tutar}", "ödeme", "borc", "borç", "ceza", "vergi", "iade", "alacağınız", "destek", "hesab", "kredi", "kartınız", "iban", "kimli", "şifre", "bakiye", "aidat", "fatura", "hediye", "bedava", "kargo", "gönderi", "teslimat", "paketi", "sipariş", "tazminat", "maaş", "kampanya", "tespit edil", "hakkınız"]
+      ],
+      "neden": "Para, hesap, kargo ya da resmî bir iş konuşuyor ve tanımadığımız bir adrese gönderiyor. Adresi sen de tanımıyorsan açma."
+    },
+    {
+      "id": "acele-para-isteme",
+      "seviye": "zayif",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["acil", "hemen", "çabuk", "bugün", "bekletme", "sakın söyleme", "kimseye söyleme", "yolda kaldım", "hastanedeyim", "karakoldayım", "kaza yaptım"],
+        ["para gönder!", "para gönderin", "para gönderir", "para gönderebil", "para göndermen", "para at!", "para lazım", "para istiyorlar", "para yolla", "havale yap", "lira gönder!", "lira gönderin", "lira gönderir", "lira gönderebil", "lira lazım", "lira at!", "lira atar", "lira atabil", "tl gönder!", "tl gönderin", "tl gönderir", "tl yatırır", "tl yatırın", "tl at!", "tl atar", "borç ver", "iban gönderiyorum", "iban atıyorum", "kapora"]
+      ],
+      "neden": "Acele ettirip para istiyor."
+    },
+    {
+      "id": "once-para",
+      "seviye": "zayif",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["ön ödeme", "kapora", "depozito", "hesabınıza", "yatırarak", "dosya masraf", "harç"],
+        ["{tutar}", "bin!"],
+        ["maaş", "işe", "iş!", "personel", "eleman", "kazan", "kredi", "araç", "kiralık", "ev!", "vize", "ödül"]
+      ],
+      "neden": "Bir işi ya da ödülü vermeden önce senden para istiyor."
+    },
+    {
+      "id": "para-isteme",
+      "seviye": "bilgi",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["gönderir misin", "gönderebilir misin", "atar mısın", "atabilir misin", "atarsan", "yollar mısın", "yatırır mısın", "yatırın", "borç ver"],
+        ["{tutar}", "para", "iban", "bin!"]
+      ],
+      "neden": "Senden para istiyor. Yazanı tanıyorsan bile göndermeden önce arayıp sesini duy."
+    }
+  ]
+}

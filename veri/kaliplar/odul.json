@@ -1,0 +1,17 @@
+{
+  "ad": "Sahte ödül ya da çekiliş",
+  "ne_yapmali": "Katılmadığın çekilişten ödül çıkmaz. Ödül için para ya da kart bilgisi verme.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "odul-baglantisi",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["çekiliş", "ödül", "hediye çeki", "kazandınız", "talihli", "market çek", "alışveriş çek", "kazandın!"],
+        ["almak için", "tıkla", "kargo ücret", "kazandınız", "son gün", "bilgilerinizi gir", "hemen al"]
+      ],
+      "neden": "Ödül kazandığını söyleyip seni bir bağlantıya götürüyor."
+    }
+  ]
+}

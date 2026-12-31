@@ -1,0 +1,38 @@
+{
+  "ad": "Kod isteme, uzaktan bağlanma ya da sahte savcı",
+  "ne_yapmali": "Telefonuna gelen kodu kimseye söyleme, telefonuna program kurdurma. Arayan kendini kim diye tanıtırsa tanıtsın kapat, kurumu kendin ara.",
+  "kaynaklar": ["https://www.jandarma.gov.tr/kurumlar/jandarma.gov.tr/siber-suclarla-mucadele/bilgi-notlari/1_YASADII-BAHS-_BLGNOTU.pdf"],
+  "kurallar": [
+    {
+      "id": "kod-isteme",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "uyari_cumlesini_sayma": true,
+      "hepsi": [
+        ["haneli kod", "onay kodu", "doğrulama kodu", "sms kodu", "gelen kodu", "kodu bana", "kodu bize", "sms şifre", "gelen şifre", "sms ile gelen", "gelen 6", "gelen altı", "gelen rakam", "haneli sayı", "şifre gelecek", "kod gelecek", "mesaj gelecek", "düşen şifre", "düşen kod", "link geldi", "gelen link"],
+        ["söyle", "ilet", "gönder", "yaz", "paylaş", "oku", "atar mısın", "yolla", "bana at", "tuşla", "kopyala"]
+      ],
+      "neden": "Telefonuna gelen kodu istiyor. O kodla hesabına girilebilir."
+    },
+    {
+      "id": "uzaktan-baglanma",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["anydesk", "teamviewer", "rustdesk", "ekran paylaşım", "ekranınızı paylaş", "uzaktan bağlan", "destek program", "destek uygulama"],
+        ["indir", "kur!", "kurun", "yükle", "aç", "oku", "paylaş", "bağlan", "izinleri"]
+      ],
+      "neden": "Telefonunu ya da bilgisayarını uzaktan görmeni sağlayan bir program kurmanı istiyor."
+    },
+    {
+      "id": "sahte-savci",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["savcı", "polis", "komiser", "jandarma", "emniyet", "terör", "soruşturma"],
+        ["güvenli hesab", "paranızı", "altınlarınızı", "para gönder", "para yatır", "telefonu kapatma", "kimseye söyleme", "kimseye haber verme", "altınları", "memura ver", "memura teslim"]
+      ],
+      "neden": "Polis ya da savcı gibi konuşup parana yönlendiriyor. Gerçek polis ve savcı senden para istemez."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ad": "Sahte iş ilanı",
+  "ne_yapmali": "İşe girmek için para gönderme, kimlik ya da banka hesabı verme. Şirketi kendin araştır, telefonunu kendin bul.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "kolay-para",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["evden çalış", "ek gelir", "ek iş", "part time", "yarı zamanlı", "iş fırsat", "günlük kazanç", "günde", "yorumlayarak", "beğenerek", "izleyerek", "günlük", "günde 1 saat", "günde bir saat", "ayda"],
+        ["beğen", "deneyim gerekmez", "deneyim şart değil", "günlük ödeme", "kazanmak ister", "kazanabilir", "kazanç garanti", "bin kazan", "yatırım gerekmez"],
+        ["whatsapp", "telegram", "tıkla", "linke", "mesaj at", "yazın"]
+      ],
+      "neden": "Az işe çok para vaat edip seni WhatsApp ya da Telegram'a çekiyor."
+    },
+    {
+      "id": "ise-girmek-icin-para",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["işe başla", "iş başvuru", "işe alın", "başvurunuz", "paketleme iş", "evden iş", "evde iş", "ilk hafta kazanc", "eleman", "evinizde"],
+        ["dosya ücret", "evrak ücret", "evrak ve dosya ücret", "eğitim ücret", "kayıt ücret", "depozito", "kapora", "malzeme bedel", "malzeme ücret", "başlangıç ücret"],
+        ["yatır", "gönder", "öde", "havale", "iban", "alıyoruz", "alınır"]
+      ],
+      "neden": "İşe başlamak için senden para istiyor."
+    }
+  ]
+}

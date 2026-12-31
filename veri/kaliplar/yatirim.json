@@ -1,0 +1,18 @@
+{
+  "ad": "Garantili kazanç vaadi",
+  "ne_yapmali": "Kazancı garanti eden yatırım olmaz. Para gönderme, gruba katılma.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "garantili-kazanc",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["yatırım", "kripto", "borsa", "hisse", "coin", "forex", "sinyal"],
+        ["kazanç garanti", "garantili", "garanti kazanç", "haftada yüzde", "günde yüzde", "ayda yüzde", "kesin kazanç", "katla"],
+        ["grub", "katıl", "başla", "whatsapp", "telegram", "yatır", "gönder", "yaz"]
+      ],
+      "neden": "Yatırım için garantili kazanç söz veriyor."
+    }
+  ]
+}

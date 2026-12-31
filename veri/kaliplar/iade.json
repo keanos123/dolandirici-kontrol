@@ -1,0 +1,17 @@
+{
+  "ad": "Sahte para iadesi",
+  "ne_yapmali": "İade almak için kart bilgisi yazma. Alışveriş yaptığın yerin uygulamasından ya da bankandan kendin kontrol et.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "iade-baglantisi",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["iade", "geri ödeme", "aidat", "geri verilecek", "fazla ödediğiniz"],
+        ["almak için", "kart bilgi", "iban", "tıkla", "bilgilerinizi gir", "hesabınıza al"]
+      ],
+      "neden": "Para iadesi vaat edip bilgilerini bir bağlantıya yazmanı istiyor."
+    }
+  ]
+}

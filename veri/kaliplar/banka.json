@@ -1,0 +1,39 @@
+{
+  "ad": "Sahte banka mesajı",
+  "ne_yapmali": "Bağlantıya dokunma. Bankanı kartının arkasındaki numaradan kendin ara ya da mobil uygulamasını kendin aç.",
+  "kaynaklar": [],
+  "kurallar": [
+    {
+      "id": "banka-hesap-korkutma",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["hesab", "kart", "mobil bankacılık", "internet bankacılığı", "banka"],
+        ["bloke", "askıya", "kapatıl", "kısıtlan", "şifreniz sona", "şifrenizi yenile", "şifreniz bugün sona", "size ait değilse", "siz yapmadıysanız", "onaylamıyorsanız", "iptal için", "şüpheli işlem", "limitiniz", "onay vermek", "onaylamak için", "giriş yapıldı", "silinecek", "kapanm", "kapanacak", "kimliğinizi onayla"]
+      ],
+      "neden": "Hesabın ya da kartınla ilgili korkutup seni bankanın bilinen adresi olmayan bir bağlantıya götürüyor."
+    },
+    {
+      "id": "banka-kart-bilgisi",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "uyari_cumlesini_sayma": true,
+      "hepsi": [
+        ["kart numara", "kart bilgi", "son kullanma", "cvv", "cvc", "kartın arkasındaki üç", "kart şifre", "16 rakam", "on altı rakam", "kartın önündeki", "arkadaki 3", "kart doğrulama", "güvenlik kodu", "kartınızın üstündeki"],
+        ["yaz", "gir", "gönder", "ilet", "paylaş", "söyle", "doğrula", "güncelle", "oku", "teyit"]
+      ],
+      "neden": "Kart bilgilerini istiyor. Bunu mesajla isteyen kişiye verme."
+    },
+    {
+      "id": "kredi-masrafi",
+      "seviye": "guclu",
+      "baglanti": "farketmez",
+      "hepsi": [
+        ["kredi", "faizsiz", "faizle"],
+        ["dosya masraf", "dosya ücret", "sigorta bedel", "sigorta ücret", "ön ödeme"],
+        ["yatır", "gönder", "öde", "havale"]
+      ],
+      "neden": "Kredi vermek için önce senden para istiyor."
+    }
+  ]
+}

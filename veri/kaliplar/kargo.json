@@ -1,0 +1,17 @@
+{
+  "ad": "Sahte kargo",
+  "ne_yapmali": "Bağlantıya dokunma. Kargo beklediğin yerin uygulamasını ya da sitesini kendin açıp takip numaranla bak.",
+  "kaynaklar": ["https://www.garantibbva.com.tr/blog/dolandiricilikta-yeni-yontem-kargonuz-teslim-edilemedi"],
+  "kurallar": [
+    {
+      "id": "kargo-bilgi-ya-da-para",
+      "seviye": "guclu",
+      "baglanti": "yabanci",
+      "hepsi": [
+        ["kargo", "paket", "gönderi", "koli", "kurye", "sipariş", "teslimat"],
+        ["adres eksik", "adres hata", "adres bilgi", "adres teyi", "adresinizi güncelle", "adres güncelle", "adres doğrula", "teslim edilemedi", "teslim edilemiyor", "teslimat ücret", "kargo ücret", "gümrük", "ödeme yap", "ücretini öde", "bilgilerinizi doğrula", "bilgilerinizi güncelle", "iade edilecek", "bekletil", "evde bulamadı", "adreste bulunamadı", "yeni teslimat gün", "numaranız yanlış", "adresiniz yanlış", "geri gidecek", "imha edil", "vergi öden", "ön onay", "iptal olur", "iptal edilecek"]
+      ],
+      "neden": "Kargo bahanesiyle seni bir bağlantıya götürüp adres, kart ya da ödeme istiyor."
+    }
+  ]
+}

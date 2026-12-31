@@ -1,0 +1,4 @@
+{
+  "aciklama": "Gerçek kurumların uyarı cümleleri. 'uyari_cumlesini_sayma' açık olan kurallar, içinde bunlardan biri geçen cümleye bakmaz. Mesajın kalanı yine kontrol edilir.",
+  "liste": ["kimseyle paylaşmayın", "kimse ile paylaşmayın", "kimseyle paylaşma!", "kimseye vermeyin", "kimseye söylemeyin", "şifre istemez", "şifre istemeyiz", "kod istemez", "bilgi istemez", "talep etmez", "yalnızca kuryeye", "sadece kuryeye"]
+}
