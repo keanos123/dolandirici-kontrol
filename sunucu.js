@@ -3,7 +3,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { extname, join, normalize, sep } from "node:path";
-const KOK = fileURLToPath(new URL("..", import.meta.url));
+const KOK = fileURLToPath(new URL(".", import.meta.url));
 const TUR = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml" };
 const port = Number(process.env.PORT) || 8080;
 createServer(async (istek, cevap) => {

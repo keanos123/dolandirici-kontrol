@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync } from "node:fs";
-import { veriyiOku, ornekler } from "../araclar/veri-oku.js";
+import { veriyiOku, ornekler } from "./veri-oku.js";
 import { baglantilariBul, baglantiyiIncele } from "../kaynak/kontrol.js";
 const veri = veriyiOku();
 const dolu = (s) => typeof s === "string" && s.trim().length > 0;

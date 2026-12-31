@@ -28,6 +28,8 @@ Kurallar `veri/kaliplar/` içinde, kurumların gerçek adresleri `veri/kurumlar.
 
 ## Mesaj ekle
 
-Sana böyle bir mesaj geldiyse [buradan ekleyebilirsin](https://github.com/keanos123/dolandirici-kontrol/issues/new/choose), kod bilmen gerekmiyor. İsmini, numaranı, IBAN'ını sil. Kural yazmak istersen [CONTRIBUTING.md](CONTRIBUTING.md).
+Sana böyle bir mesaj geldiyse [buradan ekleyebilirsin](https://github.com/keanos123/dolandirici-kontrol/issues/new/choose), kod bilmen gerekmiyor. İsmini, numaranı, IBAN'ını sil.
+
+Kural eklemek istersen `veri/kaliplar/` içindeki dosyalardan birine bakıp aynı şekilde yaz. `ornekler/` içine de bir sahte, bir normal mesaj koy, sonra `npm test`.
 
 MIT lisansı.

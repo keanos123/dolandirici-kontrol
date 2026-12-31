@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { kontrolEt, sadelestir, baglantilariBul, birHarfFarkli, ifadeBul, kelimelereBol, EN_FAZLA_HARF } from "../kaynak/kontrol.js";
-import { veriyiOku, ornekler } from "../araclar/veri-oku.js";
+import { veriyiOku, ornekler } from "./veri-oku.js";
 const veri = veriyiOku();
 const bak = (m) => kontrolEt(m, veri);
 const turler = (m) => bak(m).bulgular.map((b) => b.kimlik);
