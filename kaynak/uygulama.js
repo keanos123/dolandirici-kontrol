@@ -2,16 +2,12 @@ import { kontrolEt } from "./kontrol.js";
 const $ = (id) => document.getElementById(id);
 
 const YAZI = {
-  tehlikeli: { baslik: "Tehlikeli görünüyor", ozet: "Bağlantıya dokunma, cevap yazma.", simge: "M24 5 45 42H3ZM24 18v11M24 35.500v.1" },
-  supheli: { baslik: "Şüpheli", ozet: "Kesin değil ama dikkat etmen gereken bir şey var.", simge: "M24 5a19 19 0 1 0 0 38 19 19 0 0 0 0-38ZM24 14v12M24 33.500v.1" },
-  "belirti-yok": { baslik: "Belirti bulamadım", ozet: "Bu, mesajın güvenli olduğu anlamına gelmez. Emin değilsen göndereni kendin bulduğun numaradan ara.", simge: "M21 6a15 15 0 1 0 0 30 15 15 0 0 0 0-30ZM32 32 43 43" },
+  tehlikeli: { baslik: "Bu mesaj sahte görünüyor", ozet: "Linke basma, cevap da yazma." },
+  supheli: { baslik: "Şüpheli", ozet: "Kesin sahte diyemem ama dikkat et." },
+  "belirti-yok": { baslik: "Bir şey bulamadım", ozet: "Bu, mesaj güvenli demek değil. Emin değilsen göndereni kendi bulduğun numaradan ara." },
 };
-const GENEL_ONERI = "Seni kim arıyor ya da yazıyor olursa olsun şifre, kart bilgisi ve telefonuna gelen kodu verme.";
-const ORNEK = {
-  kargo: "PTT: Paketiniz adres eksikliği nedeniyle teslim edilemedi. Adresinizi güncelleyin: https://ptt-teslimat.example/guncelle",
-  yakinim: "Anne telefonum bozuldu, bu yeni numaram. Eskisini sil. Acil bir ödemem var, şu IBAN'a para atar mısın akşam veririm.",
-  normal: "Kargonuz dağıtıma çıkmıştır. Teslimat kodunuz 4821. Kodu yalnızca kuryeye söyleyiniz.",
-};
+const GENEL_ONERI = "Kim ararsa arasın şifreni, kart bilgini ve telefonuna gelen kodu söyleme.";
+const ORNEK = "PTT: Paketiniz adres eksikliği nedeniyle teslim edilemedi. Adresinizi güncelleyin: https://ptt-teslimat.example/guncelle";
 
 const oku = async (yol) => {
   const c = await fetch(yol);
@@ -55,34 +51,33 @@ function balonuYaz(metin, belirtiler) {
   $("balon").replaceChildren(...parcalar);
 }
 
-function sonucuGoster(metin, r) {
+function sonucuGoster(metin, r, ornek = false) {
   const y = YAZI[r.sonuc];
   const belirtiler = r.bulgular.filter((b) => b.seviye !== "bilgi");
   const bilgiler = r.bulgular.filter((b) => b.seviye === "bilgi" && !(b.kimlik === "taninmayan" && r.sonuc === "belirti-yok"));
   $("sonuc").dataset.sonuc = r.sonuc;
   $("baslik").textContent = y.baslik;
   const yabanci = r.sonuc === "belirti-yok" && r.baglantilar.find((b) => !b.resmi);
-  $("ozet").textContent = yabanci ? `Ama ${yabanci.alan} adresini tanımıyorum. Sen de tanımıyorsan açma. Bu sonuç mesajın güvenli olduğu anlamına gelmez.`
-    : r.sonuc === "tehlikeli" && !r.baglantilar.length ? "Cevap yazma, para gönderme, bilgi verme." : y.ozet;
-  $("simge").setAttribute("d", y.simge);
+  $("ozet").textContent = yabanci ? `Ama ${yabanci.alan} adresini tanımıyorum. Sen de tanımıyorsan açma.`
+    : r.sonuc === "tehlikeli" && !r.baglantilar.length ? "Cevap yazma, para gönderme." : y.ozet;
   balonuYaz(metin, belirtiler);
   $("nedenler").replaceChildren(...belirtiler.map((b) => {
     const li = oge("li");
-    li.append(oge("b", b.baslik), oge("span", b.neden));
+    li.textContent = b.neden;
     return li;
   }));
   $("nedenler").hidden = !belirtiler.length;
   $("bilgiler").replaceChildren(...bilgiler.map((b) => oge("li", b.neden)));
   $("bilgiler").hidden = !bilgiler.length;
   $("oneriler").replaceChildren(...[...r.oneriler, GENEL_ONERI].map((o) => oge("li", o)));
+  $("mesela").hidden = !ornek;
+  $("yap").hidden = ornek;
   const kutu = $("sonuc");
   kutu.hidden = false;
-  kutu.classList.remove("yeni");
-  void kutu.offsetWidth;
-  kutu.classList.add("yeni");
+  if (ornek) return;
   $("baslik").focus({ preventScroll: true });
   const yumusak = !matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!matchMedia("(min-width: 60rem)").matches) kutu.scrollIntoView({ behavior: yumusak ? "smooth" : "auto", block: "start" });
+  kutu.scrollIntoView({ behavior: yumusak ? "smooth" : "auto", block: "nearest" });
 }
 
 async function kontrol() {
@@ -98,4 +93,4 @@ async function kontrol() {
 $("form").addEventListener("submit", (e) => { e.preventDefault(); kontrol(); });
 $("metin").addEventListener("input", () => { $("temizle").hidden = !$("metin").value; $("sonuc").hidden = true; hata(""); });
 $("temizle").addEventListener("click", () => { $("metin").value = ""; $("temizle").hidden = true; $("sonuc").hidden = true; hata(""); $("metin").focus(); });
-for (const d of document.querySelectorAll("[data-ornek]")) d.addEventListener("click", () => { $("metin").value = ORNEK[d.dataset.ornek]; $("temizle").hidden = false; kontrol(); });
+veri.then((v) => { if (!$("metin").value) sonucuGoster(ORNEK, kontrolEt(ORNEK, v), true); }, () => {});

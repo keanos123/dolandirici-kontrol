@@ -22,7 +22,7 @@
         ["anydesk", "teamviewer", "rustdesk", "ekran paylaşım", "ekranınızı paylaş", "uzaktan bağlan", "destek program", "destek uygulama"],
         ["indir", "kur!", "kurun", "yükle", "aç", "oku", "paylaş", "bağlan", "izinleri"]
       ],
-      "neden": "Telefonunu ya da bilgisayarını uzaktan görmeni sağlayan bir program kurmanı istiyor."
+      "neden": "Sana program kurdurmak istiyor. Kurarsan telefonunu ya da bilgisayarını uzaktan görebilir."
     },
     {
       "id": "sahte-savci",

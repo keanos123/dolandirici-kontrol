@@ -2,7 +2,7 @@
 
 ## Kod bilmeden örnek ekle
 
-GitHub'da **Issues → New issue → Örnek mesaj ekle** formunu doldur. Gerisini biz yaparız.
+GitHub'da **Issues → New issue → Örnek mesaj ekle** formunu doldur, yeter.
 
 **Göndermeden önce kişisel her şeyi değiştir:**
 
@@ -51,7 +51,7 @@ Kurallar `veri/kaliplar/` içinde. Bir kural şöyle:
 
 Yeni konu açıyorsan dosyanın adını `veri/dizin.json` listesine de ekle.
 
-**Her kural için en az bir dolandırıcılık örneği, bir de ona benzeyen normal mesaj ekle.** Normal mesajda alarm vermek, bir dolandırıcılığı kaçırmak kadar kötü: insanlar uyarıya inanmayı bırakır.
+Her kural için bir dolandırıcılık örneği, bir de ona benzeyen normal mesaj ekle. Normal mesajda çok alarm verirse kimse uyarıya inanmaz.
 
 ## Kurum adresi ekle
 

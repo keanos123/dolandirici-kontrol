@@ -1,6 +1,6 @@
 {
   "ad": "Sahte banka mesajı",
-  "ne_yapmali": "Bağlantıya dokunma. Bankanı kartının arkasındaki numaradan kendin ara ya da mobil uygulamasını kendin aç.",
+  "ne_yapmali": "Bankanı kartının arkasındaki numaradan ara ya da kendi uygulamasından bak.",
   "kaynaklar": [],
   "kurallar": [
     {
@@ -11,7 +11,7 @@
         ["hesab", "kart", "mobil bankacılık", "internet bankacılığı", "banka"],
         ["bloke", "askıya", "kapatıl", "kısıtlan", "şifreniz sona", "şifrenizi yenile", "şifreniz bugün sona", "size ait değilse", "siz yapmadıysanız", "onaylamıyorsanız", "iptal için", "şüpheli işlem", "limitiniz", "onay vermek", "onaylamak için", "giriş yapıldı", "silinecek", "kapanm", "kapanacak", "kimliğinizi onayla"]
       ],
-      "neden": "Hesabın ya da kartınla ilgili korkutup seni bankanın bilinen adresi olmayan bir bağlantıya götürüyor."
+      "neden": "Hesabınla korkutup link veriyor ama link bankanın bildiğim adresi değil."
     },
     {
       "id": "banka-kart-bilgisi",
@@ -22,7 +22,7 @@
         ["kart numara", "kart bilgi", "son kullanma", "cvv", "cvc", "kartın arkasındaki üç", "kart şifre", "16 rakam", "on altı rakam", "kartın önündeki", "arkadaki 3", "kart doğrulama", "güvenlik kodu", "kartınızın üstündeki"],
         ["yaz", "gir", "gönder", "ilet", "paylaş", "söyle", "doğrula", "güncelle", "oku", "teyit"]
       ],
-      "neden": "Kart bilgilerini istiyor. Bunu mesajla isteyen kişiye verme."
+      "neden": "Kart bilgini istiyor. Mesajla isteyen kimseye verme."
     },
     {
       "id": "kredi-masrafi",

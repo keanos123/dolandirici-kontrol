@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Gelen SMS'i ya da bağlantıyı yapıştır, dolandırıcılık belirtisi var mı bak. Yazdığın hiçbir yere gönderilmez.">
-<meta name="theme-color" content="#e4eaf2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111a28" media="(prefers-color-scheme: dark)">
+<meta name="description" content="SMS'i yapıştır, sahte gibi duran yerlerini gör. Mesajın hiçbir yere gitmez.">
 <title>Bu mesaj gerçek mi?</title>
 <link rel="icon" href="simge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="stil.css">
@@ -17,47 +15,44 @@
 <div class="sayfa">
   <header>
     <h1>Bu mesaj gerçek mi?</h1>
-    <p>Gelen SMS'i ya da bağlantıyı yapıştır. Dolandırıcılık belirtisi varsa nerede olduğunu göstereyim.</p>
+    <p>Kargodan, bankadan, e-Devlet'ten geldiğini söyleyen SMS'i buraya yapıştır, sahte gibi duran yerlerini çizeyim.</p>
   </header>
 
   <main>
-    <form id="form" class="giris" autocomplete="off">
-      <label for="metin">Mesaj</label>
-      <textarea id="metin" rows="6" maxlength="5000" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Mesajı buraya yapıştır"></textarea>
+    <form id="form" autocomplete="off">
+      <textarea id="metin" aria-label="Mesaj" maxlength="5000" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Mesaj"></textarea>
       <div class="dugmeler">
-        <button type="submit" class="ana">Kontrol et</button>
-        <button type="button" id="temizle" hidden>Temizle</button>
+        <button type="submit" class="ana">Bak</button>
+        <button type="button" id="temizle" hidden>Sil</button>
       </div>
-      <p class="gizlilik">Yazdığın mesaj bu sayfadan çıkmaz. Bağlantılar açılmaz, yalnız yazılışına bakılır.</p>
-      <p class="dene">Denemek için: <button type="button" data-ornek="kargo">sahte kargo mesajı</button> <button type="button" data-ornek="yakinim">numaram değişti</button> <button type="button" data-ornek="normal">sıradan mesaj</button></p>
+      <p class="not">Mesajın hiçbir yere gitmiyor, linki de açmıyorum.</p>
       <p id="hata" class="hata" role="alert" hidden></p>
     </form>
 
     <section id="sonuc" class="sonuc" aria-live="polite" hidden>
-      <div class="karar" id="karar">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path id="simge"/></svg>
-        <div><h2 id="baslik" tabindex="-1"></h2><p id="ozet"></p></div>
-      </div>
+      <p id="mesela" class="mesela" hidden>Mesela şöyle:</p>
       <blockquote id="balon" class="balon"></blockquote>
+      <h2 id="baslik" tabindex="-1"></h2>
+      <p id="ozet"></p>
       <ol id="nedenler" class="nedenler"></ol>
       <ul id="bilgiler" class="bilgiler"></ul>
-      <div id="yap" class="yap"><h3>Şimdi ne yap?</h3><ul id="oneriler"></ul></div>
+      <div id="yap" class="yap"><ul id="oneriler"></ul></div>
     </section>
   </main>
 
   <footer>
     <details>
-      <summary>Bilgilerini ya da paranı verdiysen</summary>
+      <summary>Bilgilerimi verdim, ne yapacağım?</summary>
       <ul>
-        <li>Kart ya da hesap bilgisi verdiysen bankanı hemen ara. Numarayı mesajdan değil, kartının arkasından al.</li>
-        <li>Yazdığın şifreyi başka yerde de kullanıyorsan hepsinde değiştir.</li>
-        <li>Mesajı silme, ekran görüntüsünü ve dekontu sakla. En yakın polis merkezine ya da Cumhuriyet Başsavcılığına başvur.</li>
-        <li>Sahte bağlantıyı USOM'a bildirebilirsin: ihbar@usom.gov.tr</li>
+        <li>Kart ya da hesap bilgisi verdiysen hemen bankanı ara. Numarayı mesajdan değil, kartın arkasından al.</li>
+        <li>Verdiğin şifreyi başka yerde de kullanıyorsan oralarda da değiştir.</li>
+        <li>Mesajı silme. Ekran görüntüsünü ve varsa dekontu alıp karakola ya da savcılığa git.</li>
+        <li>Sahte linki USOM'a da bildirebilirsin: ihbar@usom.gov.tr</li>
       </ul>
     </details>
-    <p>Bu sayfa hazır kurallarla çalışır ve yanılabilir. Belirti bulamaması mesajın güvenli olduğu anlamına gelmez.</p>
+    <p>Bildiğim numaralara bakıyorum, yenilerini kaçırabilirim. Bir şey bulamadıysam mesaj güvenli demek değil. <a href="https://github.com/keanos123/dolandirici-kontrol">Kodu burada</a></p>
   </footer>
 </div>
-<noscript>Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</noscript>
+<noscript>Bu sayfa JavaScript'siz çalışmıyor.</noscript>
 </body>
 </html>

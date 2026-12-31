@@ -11,7 +11,7 @@
       "hepsi": [
         ["{tutar}", "ödeme", "borc", "borç", "ceza", "vergi", "iade", "alacağınız", "destek", "hesab", "kredi", "kartınız", "iban", "kimli", "şifre", "bakiye", "aidat", "fatura", "hediye", "bedava", "kargo", "gönderi", "teslimat", "paketi", "sipariş", "tazminat", "maaş", "kampanya", "tespit edil", "hakkınız"]
       ],
-      "neden": "Para, hesap, kargo ya da resmî bir iş konuşuyor ve tanımadığımız bir adrese gönderiyor. Adresi sen de tanımıyorsan açma."
+      "neden": "Paradan, hesaptan ya da kargodan bahsedip tanımadığım bir linke yolluyor. Sen de tanımıyorsan açma."
     },
     {
       "id": "acele-para-isteme",

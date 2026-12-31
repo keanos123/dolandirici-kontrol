@@ -1,6 +1,6 @@
 {
   "ad": "Sahte ceza, HGS, fatura ya da borç mesajı",
-  "ne_yapmali": "Borcunu mesajdaki bağlantıdan ödeme. e-Devlet'e kendin girip gerçekten borcun var mı bak.",
+  "ne_yapmali": "Borcunu mesajdaki linkten ödeme. e-Devlet'e kendin girip gerçekten borcun var mı bak.",
   "kaynaklar": ["https://www.ntv.com.tr/turkiye/galeri-sahte-sms-ile-hgs-dolandiriciligina-dikkat-bir-gecis-ucreti-odenmedi-mesajiyla-kandiriyorlar,R5BPcSJhbUOR8QAAMH7g-g"],
   "kurallar": [
     {
@@ -11,7 +11,7 @@
         ["hgs", "ogs", "geçiş ücret", "geçiş borc", "trafik ceza", "ceza", "icra", "haciz", "hacz", "vergi borc", "borcunuz", "borcu bulunmakta", "kaçak geçiş", "elektriğiniz", "doğalgazınız", "suyunuz", "hattınız"],
         ["öde", "indirim", "son gün", "kapat", "tıkla", "sorgula", "başlatıl", "görüntüle", "kesilecek", "kapatılacak"]
       ],
-      "neden": "Ceza ya da borç söyleyip ödemeyi resmî olmayan bir bağlantıdan istiyor."
+      "neden": "Ceza ya da borç var deyip parayı resmî olmayan bir linkten istiyor."
     }
   ]
 }
